@@ -582,6 +582,30 @@ h2.recep-liste-baslik { margin-top: 3.5rem; margin-bottom: 1rem; }
   .cbam-hata-kutu .cbam-ikincil { padding: .25rem .75rem; font-size: .9rem; }
 }
 
+// ============ Türkiye Karbon Atlası (assets/atlas/atlas.js) ============
+// Atlas kendi yerleşimini getirir; burada yalnızca sitenin renk ve köşe değerleri
+// verilir. İki sınıflı seçici (.recep-atlas.atlas) atlasın varsayılanlarını geçer.
+// Harita yüzeyi bilerek koyu kalır: sektör renkleri koyu zemine göre ayarlanmış.
+// data-tema="acik" sayfada verilir: atlasın kendi gece algısı (prefers-color-scheme)
+// devre dışı kalır, gece/gündüz sitenin tema düğmesini izler (bu dosya iki temaya da derlenir).
+.recep-atlas.atlas {
+  --atlas-bg: #{$recep-paper};
+  --atlas-surface: #{$recep-surface};
+  --atlas-ink: #{$recep-ink};
+  --atlas-ink-2: #{mix($recep-ink, $recep-muted, 35%)};
+  --atlas-ink-3: #{$recep-muted};
+  --atlas-line: #{$recep-line};
+  --atlas-live: #{$recep-green};
+  --atlas-on-live: #{$recep-on-green};
+  --atlas-warn: #{if(lightness($recep-paper) < 50%, #FFB347, #A15C00)};
+  --atlas-radius: .75rem;
+  font-family: var(--font-brutal);
+}
+// yüklenirken yerini ayır (sayfa aşağı kaymasın); yüklenince içeriği kadar
+.recep-atlas { display: block; margin: 1.5rem 0 2.5rem; }
+.recep-atlas:not(:has(.at-tabs)) { min-height: 1100px; }
+.recep-atlas .pnl h4 { margin-top: 0; }
+
 // ============ çıktılar ============
 .recep-pubs { list-style: none; padding: 0; margin: 1rem 0 2.5rem; }
 .recep-pub { padding: 1.25rem 0; border-top: 1px solid $recep-line; }
