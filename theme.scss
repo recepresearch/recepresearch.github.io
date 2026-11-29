@@ -154,7 +154,9 @@ div.sourceCode, pre.sourceCode { border: none; background: $recep-surface; }
 
 hr { border-top: 1px solid $recep-line; opacity: 1; }
 blockquote { border-left: 3px solid $recep-green; padding-left: 1.25rem; color: $recep-ink; }
-:focus-visible { outline: 2px solid $recep-green; outline-offset: 3px; }
+// "*" anlamı ve önceliği değiştirmez; çıplak :focus-visible seçicisini derleme sonrası
+// stil ayıklaması (PurgeCSS) siliyordu ve klavye odak çerçevesi kayboluyordu.
+*:focus-visible { outline: 2px solid $recep-green; outline-offset: 3px; }
 
 // ============ navbar: bölünmüş tek satır — sol menü | [küre + recep] | sağ menü ============
 #quarto-header { top: 0; z-index: 9999; transform: none !important; }
