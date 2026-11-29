@@ -2,6 +2,6 @@ Türkiye Karbon Atlası (TR-Energy Policy Tracker) — sunucusuz web sürümü
 Copyright (c) 2026 Selahattin İlhan · MIT (bkz. LICENSE)
 Veri: Climate TRACE, Global Energy Monitor, Ember (CC BY 4.0), Natural Earth
 Kaynak kod: https://github.com/ilhanselahattin/TR-Energy-Policy-Tracker
-Commit: b711b20ea4af719bfc118b317a09eb049aecf585
+Commit: b9ddcbda5ba8305214b8cadb9cd15204595a99c6
 Kopyalandı: 2026-11-29 (_araclar/atlas-guncelle.py)
 Bu klasörü elle düzenlemeyin; değişiklikler aracın deposunda yapılır.
