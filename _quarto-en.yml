@@ -18,7 +18,7 @@ project:
 lang: en
 
 website:
-  description: "RECEP — Environment, Clean Energy and Economic Policies Research Group, Yıldız Technical University."
+  description: "RECEP — Research Group on Environment, Clean Energy, and Economic Policy, Yıldız Technical University."
   site-url: "https://recepresearch.org/en/"
 
   navbar:
@@ -67,7 +67,7 @@ website:
   page-footer:
     border: true
     # v7: two quiet blocks — name, group and university on the left; contact (+ language link added by _quarto.yml script) on the right
-    left: '<span class="recep-alt-ad">© 2026 RECEP</span><span class="recep-alt-satir">Environment, Clean Energy and Economic Policies Research Group</span><span class="recep-alt-satir">Yıldız Technical University</span>'
+    left: '<span class="recep-alt-ad">© 2026 RECEP</span><span class="recep-alt-satir">Research Group on Environment, Clean Energy, and Economic Policy</span><span class="recep-alt-satir">Yıldız Technical University</span>'
     right:
       - text: "contact"
         href: contact/index.qmd
