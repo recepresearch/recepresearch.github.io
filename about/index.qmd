@@ -6,7 +6,7 @@ page-navigation: false
 ---
 
 ::: {.recep-metin}
-The Environment, Clean Energy and Economic Policies Research Group (RECEP) is an influential academic community at Yıldız Technical University. Focusing on sustainability, clean energy and economic policy, RECEP aims to develop sustainable policies in response to global challenges, to contribute to the related body of knowledge and to encourage innovation.
+The Research Group on Environment, Clean Energy, and Economic Policy (RECEP) is an influential academic community at Yıldız Technical University. Focusing on sustainability, clean energy and economic policy, RECEP aims to develop sustainable policies in response to global challenges, to contribute to the related body of knowledge and to encourage innovation.
 
 Through its activities, research and collaborations, RECEP aims to become an international hub. The group seeks to bring together scientists, business people and policymakers from around the world to contribute to the changes needed for a sustainable, clean and prosperous future, and to develop solutions building on these collaborations.
 
