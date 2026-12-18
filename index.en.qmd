@@ -1,8 +1,8 @@
 ---
-pagetitle: "RECEP · Environment, Clean Energy and Economic Policies Research Group | Yıldız Technical University"
+pagetitle: "RECEP · Research Group on Environment, Clean Energy, and Economic Policy | Yıldız Technical University"
 title-prefix: ""
 hero-baslik: "recep"
-description: "Environment, Clean Energy and Economic Policies Research Group"
+description: "Research Group on Environment, Clean Energy, and Economic Policy"
 output-file: index.html
 page-layout: full
 toc: false
