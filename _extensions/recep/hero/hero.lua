@@ -166,7 +166,7 @@ local function kurumBilgisi(dil)
     { "@context", "https://schema.org" },
     { "@type", "ResearchOrganization" },
     { "name", "RECEP" },
-    { "alternateName", en and "Environment, Clean Energy and Economic Policies Research Group"
+    { "alternateName", en and "Research Group on Environment, Clean Energy, and Economic Policy"
                            or "Çevre, Temiz Enerji ve Ekonomi Politikaları Araştırma Grubu" },
     { "url", en and SITE .. "en/" or SITE },
     { "logo", SITE .. "assets/marka/apple-touch-icon.png" },
