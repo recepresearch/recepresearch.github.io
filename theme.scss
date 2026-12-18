@@ -308,12 +308,12 @@ blockquote { border-left: 3px solid $recep-green; padding-left: 1.25rem; color: 
 
 // ============ ana sayfa: küre hero (_extensions/recep/hero · assets/js/kure.js) ============
 .recep-khero {
-  min-height: calc(100svh - 68px);
+  min-height: auto;
   display: flex; flex-direction: column; align-items: center; justify-content: center;
   text-align: center;
   padding: clamp(1.5rem, 4vh, 3rem) 0 clamp(2rem, 6vh, 4rem);
 }
-.recep-khero-kure { width: min(66vh, 660px, 94vw); aspect-ratio: 1 / 1; }
+.recep-khero-kure { width: min(33vh, 330px, 60vw); aspect-ratio: 1 / 1; }
 .recep-khero-kure canvas { width: 100% !important; height: 100% !important; display: block; }
 // sürüklenebilir küre (assets/js/kure.js): tut-döndür imleci; dokunmatikte dikey kaydırma
 // sayfaya kalır (pan-y), yatay sürükleme küreyi döndürür. Metin seçimi ve sürükle-bırak kapalı.
