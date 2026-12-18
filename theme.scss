@@ -255,7 +255,7 @@ blockquote { border-left: 3px solid $recep-green; padding-left: 1.25rem; color: 
   background: transparent; color: $recep-green;
   border: 1px solid $recep-green; border-radius: 50rem; overflow: hidden;
   a, span { padding: .38rem .5rem; color: $recep-green; text-decoration: none; }
-  span { padding: .38rem 0; opacity: .5; }
+  span { display: none; }
   a:not(.aktif) { opacity: .55; transition: opacity .15s ease; }
   a:not(.aktif):hover { opacity: 1; }
   a.aktif { background: $recep-green; color: $recep-on-green; }
