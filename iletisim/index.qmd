@@ -2,6 +2,7 @@
 title: "iletişim"
 description: "E-posta, adres, sosyal medya bağlantıları."
 toc: false
+css: ../assets/iletisim.css
 ---
 
 :::: {.recep-grid}
@@ -32,7 +33,7 @@ Esenler, İstanbul
 
 ### sosyal medya bağlantıları {.unnumbered .unlisted .no-anchor}
 
-içerik hazırlanıyor.
+[LinkedIn](https://www.linkedin.com/company/recepresearch/)
 :::
 
 ::::
