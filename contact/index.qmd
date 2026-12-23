@@ -2,6 +2,7 @@
 title: "contact"
 description: "E-mail, address, social media links."
 toc: false
+css: ../assets/iletisim.css
 ---
 
 :::: {.recep-grid}
@@ -32,7 +33,7 @@ Esenler, İstanbul, Türkiye
 
 ### social media links {.unnumbered .unlisted .no-anchor}
 
-content in preparation.
+[LinkedIn](https://www.linkedin.com/company/recepresearch/)
 :::
 
 ::::
