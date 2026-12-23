@@ -11,7 +11,10 @@ toc: false
 
 ### e-mail {.unnumbered .unlisted .no-anchor}
 
-content in preparation.
+RECEP: [recep@yildiz.edu.tr](mailto:recep@yildiz.edu.tr)
+
+Head: Prof. Tunç Durmaz\
+[tdurmaz@yildiz.edu.tr](mailto:tdurmaz@yildiz.edu.tr)
 :::
 
 ::: {.recep-card}
@@ -19,7 +22,9 @@ content in preparation.
 
 ### address {.unnumbered .unlisted .no-anchor}
 
-content in preparation.
+Yıldız Technical University, Davutpaşa Campus\
+Faculty of Economics and Administrative Sciences (İİBF) Building, B-01\
+Esenler, İstanbul, Türkiye
 :::
 
 ::: {.recep-card}
