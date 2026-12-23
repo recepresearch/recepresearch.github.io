@@ -11,7 +11,10 @@ toc: false
 
 ### e-posta {.unnumbered .unlisted .no-anchor}
 
-içerik hazırlanıyor.
+RECEP: [recep@yildiz.edu.tr](mailto:recep@yildiz.edu.tr)
+
+Grup yürütücüsü: Prof. Dr. Tunç Durmaz\
+[tdurmaz@yildiz.edu.tr](mailto:tdurmaz@yildiz.edu.tr)
 :::
 
 ::: {.recep-card}
@@ -19,7 +22,9 @@ içerik hazırlanıyor.
 
 ### adres {.unnumbered .unlisted .no-anchor}
 
-içerik hazırlanıyor.
+Yıldız Teknik Üniversitesi, Davutpaşa Kampüsü\
+İİBF Binası, B-01\
+Esenler, İstanbul
 :::
 
 ::: {.recep-card}
