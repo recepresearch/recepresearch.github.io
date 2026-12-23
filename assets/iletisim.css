@@ -1,0 +1,10 @@
+/* Yalnızca iletişim sayfası (iletisim/, contact/): daha küçük yazı, daha az boşluk */
+.recep-dhero { --baslik: clamp(1.9rem, 3.4vw, 2.5rem); margin: clamp(1.25rem, 3vw, 2.25rem) 0 1.25rem; }
+.recep-dhero-alt { font-size: 1rem; margin-top: .5rem; }
+.recep-grid { margin: 0 0 2rem; }
+.recep-card { padding: .5rem 0 1rem; }
+.recep-card h3 { font-size: 1.05rem; margin-bottom: .3rem; }
+.recep-card p { font-size: .9rem; line-height: 1.5; margin-bottom: .45rem; }
+@media (min-width: 700px) and (max-width: 991.98px) {
+  .recep-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
