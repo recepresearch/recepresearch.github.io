@@ -159,6 +159,7 @@ format:
             });
           })();
         </script>
+        <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "bb84da3bc3c84477bc87af60dc929237"}'></script><!-- End Cloudflare Web Analytics -->
     toc: true
     toc-depth: 3
     # hız (v7 adım 5): kullanılmayan özellikler kapalı → zenscroll, clipboard, tippy/popper yüklenmez.
